@@ -1,0 +1,15 @@
+[
+  {
+    "id": "1758347737169",
+    "title": "Pancakes",
+    "ingredients": [
+      "flour",
+      "milk",
+      "egg"
+    ],
+    "instructions": "Mix and fry",
+    "cookTime": "15 mins",
+    "difficulty": "medium",
+    "createdAt": "2025-09-20T05:55:37.171Z"
+  }
+]
